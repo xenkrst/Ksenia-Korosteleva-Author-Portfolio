@@ -54,7 +54,7 @@ button {
   background: rgba(247, 247, 245, .94);
   border-bottom: 1px solid var(--line);
   font: 11px/1 var(--mono);
-  letter-spacing: 0em;
+  letter-spacing: -0.005em;
 }
 
 .nav {
@@ -87,8 +87,7 @@ button {
 .section-index,
 .section-meta,
 .eyebrow,
-.work-meta,
-.work-details {
+.work-meta {
   font: 10px/1.2 var(--mono);
   letter-spacing: .04em;
   text-transform: uppercase;
@@ -113,13 +112,13 @@ h2 {
   margin: 0;
   font-family: var(--display);
   font-weight: 400;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.005em;
 }
 
 h1 {
   font-size: clamp(58px, 8vw, 142px);
   line-height: .86;
-  letter-spacing: 0em;
+  letter-spacing: -0.005em;
 }
 
 .intro {
@@ -181,7 +180,7 @@ h1 {
 
 .work-title-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 220px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 40px;
   align-items: end;
   margin: 34px 0 74px;
@@ -193,12 +192,6 @@ h1 {
   letter-spacing: -0.01em;
 }
 
-.work-details {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  color: var(--muted);
-}
 
 .magazine-grid {
   display: grid;
@@ -231,7 +224,7 @@ h1 {
 
 .skillbox-title {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 220px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 40px;
   margin: 56px 0 76px;
 }
@@ -282,7 +275,7 @@ h1 {
 .contact-main h2 {
   font-size: clamp(60px, 8vw, 130px);
   line-height: .86;
-  letter-spacing: 0em;
+  letter-spacing: -0.005em;
 }
 
 .contact-portrait {
@@ -425,10 +418,6 @@ h1 {
     font-size: clamp(48px, 14vw, 76px);
   }
 
-  .work-details {
-    margin-top: 24px;
-  }
-
   .magazine-grid {
     display: flex;
     flex-direction: column;
@@ -479,4 +468,11 @@ h1 {
   .lightbox {
     padding: 18px;
   }
+}
+
+/* Third Skillbox article */
+.work--vremya .skillbox-title { margin-bottom: 76px; }
+
+@media (max-width: 760px) {
+  .work--vremya .skillbox-title { margin-bottom: 50px; }
 }
