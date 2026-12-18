@@ -329,6 +329,10 @@ h1 {
   cursor: default;
 }
 
+.lightbox.is-editorial img {
+  filter: none;
+}
+
 .lightbox-close {
   position: fixed;
   top: 18px;
@@ -475,4 +479,66 @@ h1 {
 
 @media (max-width: 760px) {
   .work--vremya .skillbox-title { margin-bottom: 50px; }
+}
+
+/* Editorial project — same grid and typography as selected works. */
+.editorial {
+  padding-bottom: 124px;
+}
+
+.editorial-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(18px, 4vw, 70px);
+  margin: 34px 0 56px;
+}
+
+.editorial-heading h2 {
+  font-size: clamp(44px, 6.2vw, 104px);
+  line-height: .9;
+  letter-spacing: -0.01em;
+}
+
+.editorial-info {
+  font-size: clamp(17px, 1.45vw, 23px);
+  line-height: 1.25;
+}
+
+.editorial-info p {
+  margin: 0;
+}
+
+.editorial-info p + p {
+  margin-top: 12px;
+}
+
+.editorial-image {
+  margin: 0;
+}
+
+.editorial-image img {
+  height: auto;
+  filter: none;
+  cursor: zoom-in;
+}
+
+@media (max-width: 760px) {
+  .editorial {
+    padding-bottom: 90px;
+  }
+
+  .editorial-heading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin: 30px 0 36px;
+  }
+
+  .editorial-heading h2 {
+    font-size: clamp(48px, 14vw, 76px);
+  }
+
+  .editorial-info {
+    font-size: 18px;
+  }
 }

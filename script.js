@@ -6,6 +6,7 @@ document.querySelectorAll('.zoomable').forEach((image) => {
   image.addEventListener('click', () => {
     lightboxImage.src = image.currentSrc || image.src;
     lightboxImage.alt = image.alt;
+    lightbox.classList.toggle('is-editorial', Boolean(image.closest('.editorial')));
     lightbox.classList.add('is-open');
     lightbox.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -13,7 +14,7 @@ document.querySelectorAll('.zoomable').forEach((image) => {
 });
 
 function closeLightbox() {
-  lightbox.classList.remove('is-open');
+  lightbox.classList.remove('is-open', 'is-editorial');
   lightbox.setAttribute('aria-hidden', 'true');
   lightboxImage.src = '';
   document.body.style.overflow = '';
